@@ -292,6 +292,8 @@ export default function TopNavbar() {
     { label: "Kookboek", path: "/kookboek" },
     { label: "Kleine Raak", path: "/kleine-raken" },
     { label: "Bestuur", path: "/bestuur" },
+    { label: "Kermis", path: "/kermis" },
+    { label: "Corrida", path: "/corrida" },
     { label: "Nieuws", path: "/nieuws" },
     { label: "Over kwb Merchtem", path: "/over" },
     { label: "Contact", path: "/contact" },

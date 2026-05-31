@@ -1,5 +1,4 @@
 import React from "react";
-import { graphql, Link } from "gatsby";
 import KookBoekKokCloudComponent from "../../../components/page-components/kookboek-kokcloud-component";
 import Layout from "../../../components/cards/layout";
 import Seo from "../../../components/seo";
