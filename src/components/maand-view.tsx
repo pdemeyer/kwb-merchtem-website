@@ -21,7 +21,7 @@ export function MonthView({ events = [], currentDate = new Date() }: Props) {
     for (let i = 0; i < 7; i++) {
       const dayEvents = events.filter(e => isSameDay(new Date(e.date), day));
       days.push(
-        <div key={day.toLocaleString('nl-BE', { month: 'long', year: 'numeric' })} className={`border p-2 h-24 ${!isSameMonth(day, monthStart) ? 'text-gray-400' : ''}`}>
+        <div key={day.toLocaleString('nl-BE', { month: 'long', year: 'numeric' })} className={`border p-2 min-h-24 ${!isSameMonth(day, monthStart) ? 'text-gray-400' : ''}`}>
           <div className="text-sm font-bold">{format(day, 'd')}</div>
           {dayEvents.map((e, idx) => (
             <a href={`/activiteiten/${e.slug}`}> 
