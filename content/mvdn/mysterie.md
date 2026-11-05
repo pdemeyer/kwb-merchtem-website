@@ -2,20 +2,37 @@
 title: "Mysterie van de Nacht"
 slug: "mysterie-van-de-nacht"
 pagetype: "mysterie"
-date: "2025-09-15"
+date: "2026-09-15"
 itemtype: "voorpagina"
 image: "mysterie-2.jpg"
 ---
-Mysterie van de Nacht: wandeltocht met griezelen en schrikken!
+## Annulatie Mysterie van de Nacht 2026!
+
+We hadden er samen enorm naar uitgekeken, maar helaas moeten we melden dat de Mysterie van de Nacht van 24 oktober 2026 niet kan doorgaan.
+De verwachte regenval zorgt ervoor dat verschillende buitenposten niet veilig bemand kunnen worden en dat delen van het parcours te nat en moeilijk toegankelijk worden.
+
+Omdat veiligheid voor deelnemers, medewerkers en vrijwilligers voorop staat, hebben we beslist het evenement te annuleren.
+We beseffen dat dit een grote teleurstelling is en bieden hiervoor onze oprechte excuses aan. 
+Het inschrijvingsgeld zal de komende dagen volledig teruggestort worden. 
+U hoeft hiervoor zelf niets te ondernemen.
+
+Bedankt voor uw begrip en voor het vertrouwen dat u in ons stelde.
+We hopen u in de toekomst opnieuw te mogen verwelkomen op een van onze activiteiten.
+
+We kunnen je al meedelen dat 30 oktober 2027 het mysterie van de nacht zal doorgaan in Peizegem. Hopelijk zijn de weergoden ons dan wel gunstig gezind.
+Maak er toch nog een fijn weekendje van.
+
+
+## Mysterie van de Nacht: wandeltocht met griezelen en schrikken!
 
 <div style="font-size: 24px; text-align: center;">
     <a class="text-theme-link hover:text-theme-link-hover" href="#inschrijven">Inschrijven</a>  -|- <a class="text-theme-link hover:text-theme-link-hover" href="#betaling">Betalen</a> 
 </div>
 
 ## Waar en wanneer?
-Zaterdag 25 oktober. Vertrekken tussen 18u en 20u.
+Zaterdag 24 oktober. Vertrekken tussen 18u en 20u.
 
-Parochiezaal Droeshout (Steenweg op Vilvoorde 231/229).
+Parochiezaal Peizegem (Nieuwbaan 69, 1785 Merchtem).
 
 <p id="inschrijven"/>
 

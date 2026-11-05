@@ -1,3 +1,6 @@
+
+//execute this script with: "node scripts/fetch-activiteiten.js" from the root of the project
+
 // fetch-calendar.js
 require("dotenv").config();
 
@@ -15,6 +18,11 @@ const GRAPH_TOKEN = process.env.GRAPH_TOKEN; // Ensure you have set this environ
 
 function sanitizeFilename(name) {
   return name.replace(/[^a-z0-9\-]/gi, "-").toLowerCase();
+}
+
+function sanitizeMarkdownContent(content) {
+  if (!content) return "";
+  return content.replace(/"/g, '\\"');
 }
 
 function formatDate(date) {
@@ -96,14 +104,14 @@ console.log("TOKEN", GRAPH_TOKEN);
       //console.log("Attach: ", event.attach); // kan een URL of base64 zijn
 
 
-      const title = event.summary || "Untitled Event";
+      const title = sanitizeMarkdownContent(event.summary) || "Untitled Event";
 
       const dateOnly = formatDateOnly(event.start);
       const timeOnly = formatTimeOnly(event.start);
       const filename = `${dateOnly}-${sanitizeFilename(title)}.md`;
       const filePath = path.join(outputDir, filename);
 
-      let description = event.description || "";
+      let description = sanitizeMarkdownContent(event.description) || "";
 
       /*
       if (containsCID(description)) {

@@ -19,6 +19,13 @@ const kermisQuery = graphql`
           title
           pagetype
           itemtype
+          image {
+            id
+            sourceInstanceName
+            absolutePath
+            relativePath
+            publicURL
+          }
         }
         excerpt
         html
@@ -31,7 +38,6 @@ const kermisQuery = graphql`
 
 const renderKermisPage = (data) => {
   
-  console.log(data)
   return (
     <div>
       {data.data.allMarkdownRemark.edges.map(({ node }) => (
@@ -57,6 +63,7 @@ const renderKermisNode = (data) => {
   </div>
   )
 }
+
 
 const KermisPagina = () => (
   <StaticQuery query={kermisQuery} render={data => (
