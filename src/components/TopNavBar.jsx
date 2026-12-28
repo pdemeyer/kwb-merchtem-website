@@ -289,7 +289,7 @@ export default function TopNavbar() {
 
   const navItems = [
     { label: "Activiteiten", path: "/activiteiten" },
-    { label: "Fotoalbums", path: "/fotos" },
+    { label: "Foto-albums", path: "/fotos" },
     { label: "Kleine Raak", path: "/kleine-raken" },
     { label: "Bestuur", path: "/bestuur" },
     { label: "Nieuws", path: "/nieuws" },
@@ -298,9 +298,10 @@ export default function TopNavbar() {
   ];
 
   /*
-
     { label: "Mysterie van de Nacht", path: "/mysterie" },
-    { label: "Mysterie van de Nacht", path: "/mysterie" },
+    { label: "Kookboek", path: "/kookboek" },
+    { label: "Kermis", path: "/kermis" },
+    { label: "Corrida", path: "/corrida" },
     { label: "Kermis", path: "/kermis" },
     { label: "Corrida", path: "/corrida" },
   */

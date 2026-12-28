@@ -1,0 +1,33 @@
+.kermis-theme {
+  --font-sans: 'Radio Canada Big', ui-sans-serif, system-ui;
+  --theme-bg: #0d0d0d;
+  --theme-text: #e46009;
+  --theme-accent: #1f1b2e;
+  --theme-footer: #141d3adc;
+  --theme-link: #ff7518;
+  --theme-link-hover: #505050;
+  --theme-heading: #ff7518;
+  --theme-gradient-start: #540091;
+  --theme-gradient-end: #000000;
+  --theme-contrast-bg: #1f2937;
+  --theme-contrast-text: #f3f4f6;
+  --theme-contrast-link: #ece9e9;
+  --theme-contrast-link-hover: #a71212;
+  --theme-header-bg: #3e006b;
+  --theme-header-text: #ffffff;
+  --theme-header-accent: #2563eb;
+  --theme-header-accent-hover: #1d4ed8;
+  --kermis-friday-accent: #ffb36b;
+  --kermis-friday-bg: #fff4e8;
+  --kermis-sunday-accent: #ffe08a;
+  --kermis-sunday-bg: #fff9e6;
+  --kermis-monday-accent: #c8f2c2;
+  --kermis-monday-bg: #f3fff1;
+  --kermis-tuesday-accent: #b7e3ff;
+  --kermis-tuesday-bg: #f2faff;
+  --kermis-wave: linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(0, 0, 0, 0.05) 100%
+  );
+}
