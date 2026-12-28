@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>KWB Merchtem Content</title>
+    <style>
+      #cms-loading {
+        position: fixed;
+        inset: 0;
+        display: grid;
+        place-content: center;
+        text-align: center;
+        color-scheme: light dark;
+        background: Canvas;
+        color: CanvasText;
+        font: 16px system-ui;
+      }
+
+      #cms-loading .slow {
+        visibility: hidden;
+        animation: show 0s 10s forwards;
+      }
+
+      @keyframes show {
+        to {
+          visibility: visible;
+        }
+      }
+
+      body:has(.app-shell) #cms-loading {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="cms-loading">
+      <p>Loading the editor…</p>
+      <p class="slow">This is taking longer than usual. Check your connection and reload the page.</p>
+    </div>
+    <script src="https://unpkg.com/@sveltia/cms/dist/sveltia-cms.js"></script>
+  </body>
+</html>
