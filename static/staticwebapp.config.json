@@ -1,0 +1,9 @@
+{
+  "routes": [
+    {
+      "route": "/gezinsweekend",
+      "redirect": "/activiteiten/2027-04-16-gezinsweekend/",
+      "statusCode": 301
+    }
+  ]
+}
